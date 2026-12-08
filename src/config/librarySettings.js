@@ -1,0 +1,26 @@
+export const librarySettings = {
+  defaultSort: "recent",
+  defaultGrouping: "category",
+  sortOptions: [
+    { value: "recent", label: "Recently added" },
+    { value: "updated", label: "Recently updated" },
+    { value: "name-asc", label: "Name: A to Z" },
+    { value: "name-desc", label: "Name: Z to A" },
+    { value: "category", label: "Category" },
+    { value: "expiry", label: "Expiry date" },
+  ],
+  groupOptions: [
+    { value: "none", label: "No grouping" },
+    { value: "category", label: "Group by category" },
+    { value: "type", label: "Group by card type" },
+    { value: "issuer", label: "Group by issuer / bank" },
+  ],
+  cardCategories: ["BANK", "GOVERNMENT", "OTHERS"],
+  categorySummaryGroups: ["ALL", "BANK", "GOVERNMENT", "OTHERS"],
+  showCategorySummaryTiles: true,
+  enableGridView: true,
+  enableListView: true,
+  enableCsvImportExport: true,
+  enableExcelImportExport: true,
+  enableEncryptedJsonBackup: true,
+};
